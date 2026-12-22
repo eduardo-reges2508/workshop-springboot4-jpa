@@ -6,6 +6,9 @@ import java.io.Serializable;
 @Entity
 @Table(name = "tb_user")
 public class User implements Serializable {
+
+    public User(){
+    }
     private static final long serialVersionUID = 1L;
 
     @Id
